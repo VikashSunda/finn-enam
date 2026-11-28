@@ -1,168 +1,168 @@
 {
-  "checkedAt": "2026-11-28T00:33:35.762Z",
+  "checkedAt": "2026-11-28T22:48:59.915Z",
   "origin": "https://finn-enam-yid1.onrender.com",
   "feeds": [
     {
       "ticker": "RELIANCE",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:27.545Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:53.587Z",
       "filingMode": "live",
       "filings": 14,
-      "filingFetchedAt": "2026-11-28T00:33:30.049Z"
+      "filingFetchedAt": "2026-11-28T22:48:55.775Z"
     },
     {
       "ticker": "TCS",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:27.546Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:53.590Z",
       "filingMode": "live",
       "filings": 6,
-      "filingFetchedAt": "2026-11-28T00:33:29.646Z"
+      "filingFetchedAt": "2026-11-28T22:48:55.979Z"
     },
     {
       "ticker": "INFY",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:27.547Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:53.591Z",
       "filingMode": "live",
-      "filings": 12,
-      "filingFetchedAt": "2026-11-28T00:33:28.950Z"
+      "filings": 10,
+      "filingFetchedAt": "2026-11-28T22:48:55.374Z"
     },
     {
       "ticker": "HDFCBANK",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:27.453Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:53.591Z",
       "filingMode": "live",
       "filings": 12,
-      "filingFetchedAt": "2026-11-28T00:33:29.145Z"
+      "filingFetchedAt": "2026-11-28T22:48:54.677Z"
     },
     {
       "ticker": "ICICIBANK",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:29.047Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:54.875Z",
       "filingMode": "live",
       "filings": 14,
-      "filingFetchedAt": "2026-11-28T00:33:30.851Z"
+      "filingFetchedAt": "2026-11-28T22:48:56.874Z"
     },
     {
       "ticker": "ITC",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:29.248Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:55.477Z",
       "filingMode": "live",
       "filings": 6,
-      "filingFetchedAt": "2026-11-28T00:33:30.253Z"
+      "filingFetchedAt": "2026-11-28T22:48:56.374Z"
     },
     {
       "ticker": "HINDUNILVR",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:29.750Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:56.076Z",
       "filingMode": "live",
-      "filings": 16,
-      "filingFetchedAt": "2026-11-28T00:33:30.957Z"
+      "filings": 10,
+      "filingFetchedAt": "2026-11-28T22:48:57.578Z"
     },
     {
       "ticker": "MARUTI",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:30.148Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:56.076Z",
       "filingMode": "live",
-      "filings": 10,
-      "filingFetchedAt": "2026-11-28T00:33:32.365Z"
+      "filings": 9,
+      "filingFetchedAt": "2026-11-28T22:48:57.284Z"
     },
     {
       "ticker": "M&M",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:30.446Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:56.483Z",
       "filingMode": "live",
       "filings": 28,
-      "filingFetchedAt": "2026-11-28T00:33:31.851Z"
+      "filingFetchedAt": "2026-11-28T22:48:58.183Z"
     },
     {
       "ticker": "SUNPHARMA",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:30.947Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:56.979Z",
       "filingMode": "live",
       "filings": 13,
-      "filingFetchedAt": "2026-11-28T00:33:32.049Z"
+      "filingFetchedAt": "2026-11-28T22:48:58.375Z"
     },
     {
       "ticker": "DRREDDY",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:31.048Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:57.393Z",
       "filingMode": "live",
       "filings": 10,
-      "filingFetchedAt": "2026-11-28T00:33:32.745Z"
+      "filingFetchedAt": "2026-11-28T22:48:58.674Z"
     },
     {
       "ticker": "LT",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:32.051Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:57.874Z",
       "filingMode": "live",
-      "filings": 10,
-      "filingFetchedAt": "2026-11-28T00:33:33.252Z"
+      "filings": 9,
+      "filingFetchedAt": "2026-11-28T22:48:58.880Z"
     },
     {
       "ticker": "BEL",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:32.250Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:58.275Z",
       "filingMode": "live",
       "filings": 6,
-      "filingFetchedAt": "2026-11-28T00:33:32.850Z"
+      "filingFetchedAt": "2026-11-28T22:48:59.181Z"
     },
     {
       "ticker": "HAL",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:32.456Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:58.476Z",
       "filingMode": "live",
-      "filings": 5,
-      "filingFetchedAt": "2026-11-28T00:33:32.954Z"
+      "filings": 4,
+      "filingFetchedAt": "2026-11-28T22:48:59.081Z"
     },
     {
       "ticker": "TITAN",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:32.948Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:58.777Z",
       "filingMode": "live",
-      "filings": 22,
-      "filingFetchedAt": "2026-11-28T00:33:33.452Z"
+      "filings": 20,
+      "filingFetchedAt": "2026-11-28T22:48:59.381Z"
     },
     {
       "ticker": "DIXON",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:32.948Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:59.076Z",
       "filingMode": "live",
       "filings": 18,
-      "filingFetchedAt": "2026-11-28T00:33:35.701Z"
+      "filingFetchedAt": "2026-11-28T22:48:59.674Z"
     },
     {
       "ticker": "CDSL",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:33.047Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:59.174Z",
       "filingMode": "live",
-      "filings": 16,
-      "filingFetchedAt": "2026-11-28T00:33:33.547Z"
+      "filings": 15,
+      "filingFetchedAt": "2026-11-28T22:48:59.551Z"
     },
     {
       "ticker": "KPITTECH",
       "priceMode": "live",
-      "session": "2026-11-26",
-      "priceFetchedAt": "2026-11-28T00:33:33.346Z",
+      "session": "2026-11-27",
+      "priceFetchedAt": "2026-11-28T22:48:59.275Z",
       "filingMode": "live",
-      "filings": 18,
-      "filingFetchedAt": "2026-11-28T00:33:33.747Z"
+      "filings": 10,
+      "filingFetchedAt": "2026-11-28T22:48:59.841Z"
     }
   ]
 }
